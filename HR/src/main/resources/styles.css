@@ -1,0 +1,328 @@
+/* =====================================================
+   HR-Camera | ألوان التصميم
+   برتقالي:          #F97316
+   برتقالي متوسط:     #FB923C
+   برتقالي فاتح:      #FDBA74
+   برتقالي خفيف:      #FED7AA  /  #FFEDD5  /  #FFF7ED
+   كتابة سوداء:       #1F1F1F
+   كتابة رصاصية:      #4B5563  /  #6B7280
+   ===================================================== */
+
+.root {
+    -fx-font-family: "Segoe UI", "Tahoma", "Arial";
+    -fx-font-size: 14px;
+    -fx-text-fill: #1F1F1F;
+    -fx-accent: #F97316;
+    -fx-focus-color: #F97316;
+    -fx-faint-focus-color: transparent;
+    -fx-selection-bar: #FDBA74;
+    -fx-selection-bar-non-focused: #FED7AA;
+    -fx-selection-bar-text: #1F1F1F;
+}
+
+.label {
+    -fx-text-fill: #1F1F1F;
+}
+
+.app-root {
+    -fx-background-color: linear-gradient(to bottom, #FFF7ED, #FFEDD5);
+}
+
+/* ================= الأزرار العامة ================= */
+.button {
+    -fx-background-color: #F97316;
+    -fx-text-fill: #1F1F1F;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 9 20 9 20;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #FB923C;
+}
+.button:pressed {
+    -fx-background-color: #EA580C;
+}
+.button-outline {
+    -fx-background-color: transparent;
+    -fx-border-color: #F97316;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 10;
+    -fx-text-fill: #1F1F1F;
+}
+.button-outline:hover {
+    -fx-background-color: #FFEDD5;
+}
+
+/* ================= الشريط العلوي ================= */
+.top-header {
+    -fx-background-color: linear-gradient(to right, #FFEDD5, #FED7AA);
+    -fx-border-color: #FDBA74;
+    -fx-border-width: 0 0 1 0;
+}
+.welcome-text {
+    -fx-text-fill: #374151;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+.user-chip {
+    -fx-background-color: #FB923C;
+    -fx-background-radius: 20;
+    -fx-padding: 6 16 6 16;
+    -fx-text-fill: #1F1F1F;
+    -fx-font-weight: bold;
+}
+.search-field {
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-padding: 8 16 8 16;
+}
+
+/* ================= القائمة الجانبية ================= */
+.sidebar {
+    -fx-background-color: linear-gradient(to bottom, #FFF1E0, #FED7AA);
+    -fx-border-color: #FDBA74;
+    -fx-border-width: 0 1 0 1;
+}
+
+/* اسم الشركة: HR برتقالي والباقي رصاصي */
+.brand-hr {
+    -fx-fill: #F97316;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+.brand-rest {
+    -fx-fill: #4B5563;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+.brand-title {
+    -fx-text-fill: #4B5563;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+.brand-subtitle {
+    -fx-text-fill: #6B7280;
+    -fx-font-size: 12px;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12;
+    -fx-padding: 11 14 11 14;
+    -fx-cursor: hand;
+}
+.nav-button:hover {
+    -fx-background-color: #FDBA74;
+}
+.nav-button:pressed {
+    -fx-background-color: #FB923C;
+}
+.nav-button-active,
+.nav-button-active:hover,
+.nav-button-active:pressed {
+    -fx-background-color: #F97316;
+}
+.nav-text {
+    -fx-text-fill: #1F1F1F;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+.nav-icon {
+    -fx-text-fill: #C2410C;
+    -fx-font-size: 17px;
+}
+.nav-button-active .nav-icon {
+    -fx-text-fill: #1F1F1F;
+}
+
+/* ================= العناوين ================= */
+.page-title {
+    -fx-text-fill: #1F1F1F;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+.section-title {
+    -fx-text-fill: #1F1F1F;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+.muted-text {
+    -fx-text-fill: #6B7280;
+    -fx-font-size: 13px;
+}
+.big-number {
+    -fx-text-fill: #1F1F1F;
+    -fx-font-size: 38px;
+    -fx-font-weight: bold;
+}
+
+/* ================= بطاقات الإحصاء ================= */
+.stat-card {
+    -fx-background-color: #FFFAF3;
+    -fx-background-radius: 16;
+    -fx-border-color: #FDBA74;
+    -fx-border-radius: 16;
+    -fx-padding: 18;
+    -fx-effect: dropshadow(gaussian, rgba(249, 115, 22, 0.18), 14, 0.1, 0, 4);
+}
+.stat-icon {
+    -fx-background-radius: 12;
+    -fx-pref-width: 42;
+    -fx-pref-height: 42;
+    -fx-alignment: center;
+    -fx-text-fill: #1F1F1F;
+    -fx-font-size: 18px;
+}
+.stat-orange { -fx-background-color: #F97316; }
+.stat-blue   { -fx-background-color: #FB923C; }
+.stat-purple { -fx-background-color: #FDBA74; }
+.stat-green  { -fx-background-color: #FED7AA; }
+.stat-title {
+    -fx-text-fill: #4B5563;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.stat-number {
+    -fx-text-fill: #1F1F1F;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+/* ================= اللافتة الرئيسية ================= */
+.hero-banner {
+    -fx-background-color: linear-gradient(to right, #FED7AA, #FB923C);
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(249, 115, 22, 0.25), 16, 0.1, 0, 5);
+}
+.hero-eyebrow {
+    -fx-text-fill: #4B5563;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+.hero-title {
+    -fx-text-fill: #1F1F1F;
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+}
+.hero-text {
+    -fx-text-fill: #374151;
+    -fx-font-size: 16px;
+}
+.hero-badge {
+    -fx-background-color: #FFF7ED;
+    -fx-background-radius: 20;
+    -fx-padding: 6 16 6 16;
+    -fx-text-fill: #1F1F1F;
+    -fx-font-weight: bold;
+}
+
+/* ================= البطاقات العامة ================= */
+.content-card {
+    -fx-background-color: #FFFAF3;
+    -fx-background-radius: 16;
+    -fx-border-color: #FDBA74;
+    -fx-border-radius: 16;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(249, 115, 22, 0.15), 12, 0.1, 0, 3);
+}
+
+/* ================= حقول الإدخال ================= */
+.text-field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #FDBA74;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 8 12 8 12;
+    -fx-text-fill: #1F1F1F;
+    -fx-prompt-text-fill: #9CA3AF;
+}
+.text-field:focused {
+    -fx-border-color: #F97316;
+    -fx-border-width: 1.5;
+}
+.combo-box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #FDBA74;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+.combo-box .list-cell {
+    -fx-text-fill: #1F1F1F;
+}
+.combo-box-popup .list-view .list-cell:filled:hover,
+.combo-box-popup .list-view .list-cell:filled:selected {
+    -fx-background-color: #FED7AA;
+    -fx-text-fill: #1F1F1F;
+}
+
+/* ================= الجداول ================= */
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #FDBA74;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-control-inner-background: #FFFFFF;
+    -fx-control-inner-background-alt: #FFF7ED;
+    -fx-table-cell-border-color: #FFEDD5;
+}
+.table-view .column-header-background {
+    -fx-background-color: #FED7AA;
+    -fx-background-radius: 12 12 0 0;
+}
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #FED7AA;
+    -fx-border-color: #FDBA74;
+    -fx-border-width: 0 0 1 0;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #1F1F1F;
+    -fx-font-weight: bold;
+}
+.table-view .table-cell {
+    -fx-text-fill: #1F1F1F;
+}
+.table-view .table-row-cell:selected,
+.table-view .table-row-cell:selected:focused {
+    -fx-background-color: #FDBA74;
+}
+.table-view .table-row-cell:selected .table-cell,
+.table-view .table-row-cell:selected:focused .table-cell {
+    -fx-text-fill: #1F1F1F;
+}
+.table-view .placeholder .label {
+    -fx-text-fill: #6B7280;
+}
+
+/* ================= شريط التقدم ================= */
+.progress-bar > .track {
+    -fx-background-color: #FFEDD5;
+    -fx-background-insets: 0;
+    -fx-background-radius: 8;
+}
+.progress-bar > .bar,
+.orange-progress > .bar {
+    -fx-background-color: #F97316;
+    -fx-background-insets: 0;
+    -fx-background-radius: 8;
+}
+
+/* ================= التمرير ================= */
+.page-scroll {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+.page-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+.scroll-bar .thumb {
+    -fx-background-color: #FDBA74;
+    -fx-background-radius: 8;
+}
+.scroll-bar .track {
+    -fx-background-color: transparent;
+}
